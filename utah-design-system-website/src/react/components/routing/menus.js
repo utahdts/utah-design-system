@@ -63,6 +63,7 @@ export const menuGuidelinesSecondary = {
       children: [
         { link: pages.colorGuidelines.link, title: pages.colorGuidelines.pageTitle },
         { link: pages.depthElevationShadows.link, title: pages.depthElevationShadows.pageTitle },
+        { link: pages.gis.link, title: pages.gis.pageTitle },
         { link: pages.images.link, title: pages.images.pageTitle },
         { link: pages.layout.link, title: pages.layout.pageTitle },
         { link: pages.opacity.link, title: pages.opacity.pageTitle },

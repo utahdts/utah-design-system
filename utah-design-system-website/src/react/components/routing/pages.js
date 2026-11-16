@@ -14,6 +14,7 @@ import { DepthElevationShadowsDocumentation } from '../websiteContent/guidelines
 import { DigitalCredentials } from '../websiteContent/guidelines/DigitalCredentials';
 import { FormGeneralDocumentation } from '../websiteContent/guidelines/FormGeneralDocumentation';
 import { GuidelinesLanding } from '../websiteContent/guidelines/GuidelinesLanding';
+import { GISDocumentation } from '../websiteContent/guidelines/GISDocumentation';
 import { ImagesDocumentation } from '../websiteContent/guidelines/ImagesDocumentation';
 import { LayoutDocumentation } from '../websiteContent/guidelines/LayoutDocumentation';
 import { OpacityDocumentation } from '../websiteContent/guidelines/OpacityDocumentation';
@@ -208,6 +209,14 @@ export const pages = {
     link: pageUrls.depthElevationShadows,
     menuSecondary: menusEnum.SECONDARY_MENU_GUIDELINES,
     pageTitle: 'Depth / Elevation / Shadows',
+    template: layoutTemplatesEnum.DOCUMENTATION_TEMPLATE,
+  }),
+  gis: /** @type {Page} */ ({
+    content: GISDocumentation,
+    legacyLinks: ['/guidelinesStandards/gisAccessibility'],
+    link: pageUrls.gis,
+    menuSecondary: menusEnum.SECONDARY_MENU_GUIDELINES,
+    pageTitle: 'GIS (Geographic Information System)',
     template: layoutTemplatesEnum.DOCUMENTATION_TEMPLATE,
   }),
   images: /** @type {Page} */ ({
