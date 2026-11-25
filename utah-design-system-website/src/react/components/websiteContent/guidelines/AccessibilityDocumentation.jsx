@@ -378,7 +378,7 @@ export function AccessibilityDocumentation() {
         (
         <em>
           <ExternalLink href="https://le.utah.gov/xcode/Title63A/Chapter16/63A-16-S209.html">§63A-16-209</ExternalLink>
-          &nbsp;/&nbsp;<ExternalLink href="https://adminrules.utah.gov/public/rule/R895-14/Current%20Rules">R895-14</ExternalLink>.{' '}
+          &nbsp;/&nbsp;<ExternalLink href="https://adminrules.utah.gov/Rule/2088/51/7344/R895-14">R895-14</ExternalLink>.{' '}
           Access to Information Technology for Users with Disabilities.
         </em>
         )

@@ -10,6 +10,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 - ## Website
   - Added GIS Documentation
+  - Updated rule link
 
 # [5.3.0] 08/10/2026
 - ## Update
