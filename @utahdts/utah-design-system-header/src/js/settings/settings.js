@@ -21,28 +21,33 @@ function doLoadHeader() {
 const MAX_EVENT_FIRES = 15000;
 let numberEventFires = 0;
 
-const intervalId = setInterval(
-  () => {
-    numberEventFires += 1;
-    if (
-      numberEventFires >= MAX_EVENT_FIRES
-      || (typeof window === 'undefined')
-      // @ts-expect-error header puts this member on window
-      || window['@utahdts/utah-design-system-header']?.isSetUtahHeaderSettingsCalled
-    ) {
-      clearInterval(intervalId);
-    } else {
-      // please, developer, call setUtahHeaderSettings() as soon as you receive this event... the header
-      // can't load if you don't give it any settings.
-      document.dispatchEvent(new Event(events.HEADER_LOADED));
-    }
-  },
-  2
-);
+// This module runs as soon as it is imported, including on the server (SSR/Node) where `window` does not exist.
+// Only start the polling interval when `window` exists; on the server, skip it so importing doesn't throw or leave a timer running.
+const intervalId = (typeof window === 'undefined')
+  ? undefined
+  : setInterval(
+    () => {
+      numberEventFires += 1;
+      if (
+        numberEventFires >= MAX_EVENT_FIRES
+        // @ts-expect-error header puts this member on window
+        || window['@utahdts/utah-design-system-header']?.isSetUtahHeaderSettingsCalled
+      ) {
+        clearInterval(intervalId);
+      } else {
+        // please, developer, call setUtahHeaderSettings() as soon as you receive this event... the header
+        // can't load if you don't give it any settings.
+        document.dispatchEvent(new Event(events.HEADER_LOADED));
+      }
+    },
+    2
+  );
 
-window.addEventListener('pagehide', ()=> {
-  clearInterval(intervalId);
-});
+if (typeof window !== 'undefined') {
+  window.addEventListener('pagehide', () => {
+    clearInterval(intervalId);
+  });
+}
 
 /**
  * @param {SettingsInput} newSettings
