@@ -172,6 +172,20 @@
  * }
  */
 
+
+/**
+ * @typedef HeaderBanner {
+ *   @property {string} [title] - Title of the banner
+ *   @property {string} message - Content of the banner
+ *   @property {string} [linkText] - What the link should say
+ *   @property {string} [link] - URL of the link
+ *   @property {string} [backgroundColor] - Color of the banner
+ *   @property {string} [icon] - Icon fo the banner
+ *   @property {string} placement - Above or below the header
+ *   @property {string} id - ID used to track when banners are closed
+ * }
+ */
+
 /**
  * @typedef Badge {
  *  @property {string} [className] - a class to add to the badge for custom formatting like color

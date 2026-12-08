@@ -8,5 +8,6 @@ export { defaultSettings } from './js/settings/defaultSettings';
 export { getUtahHeaderSettings } from './js/settings/getUtahHeaderSettings';
 export { setUtahFooterSettings, setUtahHeaderSettings } from './js/settings/settings';
 export { popupFocusHandler } from './js/misc/popupFocusHandler';
+export { renderHeaderBanner } from './js/renderables/headerBanner/renderHeaderBanner'
 // @ts-expect-error - Vite injects import.meta.env
 export const UTDS_VERSION = import.meta.env.UTDS_VERSION || 'unknown';

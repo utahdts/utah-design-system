@@ -1,0 +1,41 @@
+.utds-header-banner {
+  &__wrapper {
+    position: relative;
+    padding: var(--spacing-xs) 0;
+  }
+
+  &__content {
+    display: flex;
+    justify-content: center;
+    gap: var(--spacing-xs);
+    align-items: center;
+    padding: 0 var(--form-ele-medium);
+  }
+
+  &__title {
+    font-weight: var(--font-weight-bold);
+  }
+
+  &__icon {
+    > div {
+      height: 100%;
+      display: flex;
+      justify-items: center;
+    }
+  }
+
+  &__link {
+    &-wrapper {
+      flex-shrink: 0;
+    }
+  }
+
+  &__close {
+    position: absolute;
+    right: 0;
+    top: calc(50% - (var(--form-ele-medium) / 2));
+    &-button.icon-button [class*=utds-icon-before-]::before{
+      font-size: var(--font-size-xs);
+    }
+  }
+}

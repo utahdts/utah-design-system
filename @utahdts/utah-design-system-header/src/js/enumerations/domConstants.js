@@ -56,6 +56,15 @@ export const domConstants = {
   FOOTER_LINK_TERMS_ID: 'utds-footer-terms-link',
   FOOTER_LINKS: 'utds-footer__links',
 
+  HEADER_BANNER_WRAPPER: 'utds-header-banner__wrapper',
+  HEADER_BANNER_CONTENT: 'utds-header-banner__content',
+  HEADER_BANNER_ICON: 'utds-header-banner__icon',
+  HEADER_BANNER_TITLE: 'utds-header-banner__title',
+  HEADER_BANNER_MESSAGE: 'utds-header-banner__message',
+  HEADER_BANNER_LINK: 'utds-header-banner__link',
+  HEADER_BANNER_CLOSE: 'utds-header-banner__close',
+  HEADER_BANNER_CLOSE_BUTTON: 'utds-header-banner__close-button',
+
   LOGO: 'utds-logo-wrapper',
   LOGO_OFFICIAL_CLOSE_BUTTON: 'utds-official-website-popup__close-button',
   LOGO_OFFICIAL_WRAPPER: 'utds-official-website-popup__wrapper',
