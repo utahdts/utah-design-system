@@ -8,6 +8,7 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 - ## Utah Header:
   - Added `<title>` to svg's in the header
   - Fixed css for overflowing menu bar
+  - Ensure user name uses utf-8 encoding
 
 - ## Utah Design System:
   - Changes for Server Side Rendering (SSR) for the header
