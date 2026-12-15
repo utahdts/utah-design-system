@@ -4,13 +4,17 @@ All notable changes to this project will be documented in this file.
 
 This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-# [5.4.0] 11/16/2026
+# [5.4.0] 12/15/2026
 - ## Utah Header:
-  - Added <title> to svg's
+  - Added `<title>` to svg's in the header
+  - Fixed css for overflowing menu bar
+
+- ## Utah Design System:
+  - Changes for Server Side Rendering (SSR) for the header
 
 - ## Website
-  - Added GIS Documentation
-  - Updated rule link
+  - Added GIS accessibility documentation
+  - Updated links to accessibility rules in State Code
 
 # [5.3.0] 08/10/2026
 - ## Update
