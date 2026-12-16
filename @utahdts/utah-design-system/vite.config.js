@@ -25,8 +25,8 @@ export default defineConfig(({ mode }) => {
         // Could also be a dictionary or array of multiple entry points
         entry: (
           ['development-local', 'production-website'].includes(mode)
-            ? [resolve(__dirname, 'index.js'), resolve(__dirname, 'dist/utah-design-system.es.js'), resolve(__dirname, 'dist/utah-design-system.umd.js')]
-            : [resolve(__dirname, 'index.js')]
+            ? [resolve(import.meta.dirname, 'index.js'), resolve(import.meta.dirname, 'dist/utah-design-system.es.js'), resolve(import.meta.dirname, 'dist/utah-design-system.umd.js')]
+            : [resolve(import.meta.dirname, 'index.js')]
         ),
         name: '@utahdts/utah-design-system',
         // the proper extensions will be added
