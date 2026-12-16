@@ -193,6 +193,13 @@ export const pages = {
     pageTitle: 'Browser Compatibility & Mobile First',
     template: layoutTemplatesEnum.DOCUMENTATION_TEMPLATE,
   }),
+  gis: /** @type {Page} */ ({
+    content: GISDocumentation,
+    link: pageUrls.gis,
+    menuSecondary: menusEnum.SECONDARY_MENU_GUIDELINES,
+    pageTitle: 'GIS Accessibility',
+    template: layoutTemplatesEnum.DOCUMENTATION_TEMPLATE,
+  }),
 
   // === guidelines documentation components - design === //
   colorGuidelines: /** @type {Page} */ ({
@@ -209,14 +216,6 @@ export const pages = {
     link: pageUrls.depthElevationShadows,
     menuSecondary: menusEnum.SECONDARY_MENU_GUIDELINES,
     pageTitle: 'Depth / Elevation / Shadows',
-    template: layoutTemplatesEnum.DOCUMENTATION_TEMPLATE,
-  }),
-  gis: /** @type {Page} */ ({
-    content: GISDocumentation,
-    legacyLinks: ['/guidelinesStandards/gisAccessibility'],
-    link: pageUrls.gis,
-    menuSecondary: menusEnum.SECONDARY_MENU_GUIDELINES,
-    pageTitle: 'GIS (Geographic Information System)',
     template: layoutTemplatesEnum.DOCUMENTATION_TEMPLATE,
   }),
   images: /** @type {Page} */ ({

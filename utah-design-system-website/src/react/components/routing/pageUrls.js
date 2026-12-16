@@ -39,7 +39,7 @@ export const pageUrls = {
   gettingStarted: /** @type {PageUrl} */ ('/gettingStarted'),
   gettingStartedDesigner: /** @type {PageUrl} */ ('/resources/gettingStartedDesigner'),
   gettingStartedDeveloper: /** @type {PageUrl} */ ('/resources/gettingStartedDeveloper'),
-  gis: /** @type {PageUrl} */ ('/guidelinesStandards/designGuidelines/gisAccessibility'),
+  gis: /** @type {PageUrl} */ ('/guidelinesStandards/gisAccessibility'),
   guidelines: /** @type {PageUrl} */ ('/guidelinesStandards'),
   hamburger: /** @type {PageUrl} */ ('/library/components/navigationLinks/hamburger'),
   headings: /** @type {PageUrl} */ ('/library/components/textLayout/headings'),
