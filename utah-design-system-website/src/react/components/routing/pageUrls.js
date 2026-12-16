@@ -42,6 +42,7 @@ export const pageUrls = {
   gis: /** @type {PageUrl} */ ('/guidelinesStandards/designGuidelines/gisAccessibility'),
   guidelines: /** @type {PageUrl} */ ('/guidelinesStandards'),
   hamburger: /** @type {PageUrl} */ ('/library/components/navigationLinks/hamburger'),
+  headerBannerPattern: /** @type {PageUrl} */ ('/library/patterns/headerBanner'),
   headings: /** @type {PageUrl} */ ('/library/components/textLayout/headings'),
   home: /** @type {PageUrl} */ ('/'),
   iconBar: /** @type {PageUrl} */ ('/library/components/buttonsTags/iconBar'),

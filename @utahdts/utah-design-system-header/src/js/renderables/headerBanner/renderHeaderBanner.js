@@ -74,7 +74,7 @@ export function renderHeaderBanner(banner) {
   if (document.getElementById(banner.id)) { return }
 
   // If banner was dismissed less than 48h ago we do not display it
-  if (Object.keys(bannersInStorage)) {
+  if (Object.keys(bannersInStorage).includes(banner.id)) {
     const timestamp = new Date(bannersInStorage[banner.id]).getTime();
     if (Date.now() - timestamp < (48 * 60 * 60 * 1000)) {
       return;

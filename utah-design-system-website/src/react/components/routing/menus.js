@@ -226,6 +226,11 @@ export const menuLibraryPatternsSecondary = {
       link: pages.aiChatbot.link,
       parentLinks: [pages.library.link],
     },
+    {
+      title: 'Header Banner',
+      link: pages.headerBanner.link,
+      parentLinks: [pages.library.link],
+    },
   ],
 };
 
