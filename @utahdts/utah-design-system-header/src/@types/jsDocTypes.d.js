@@ -5,7 +5,7 @@
 
 /** @typedef {HTMLElement} ChildNode */
 
-/** @typedef {(function(MouseEvent | TouchEvent | KeyboardEvent): void)} EventAction */
+/** @typedef {(e: MouseEvent | TouchEvent | KeyboardEvent) => void} EventAction */
 
 /** @interface Partial - typescript has "Partial" built-in while JSDoc does not know about "type utilities" */
 

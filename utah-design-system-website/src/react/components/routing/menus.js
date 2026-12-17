@@ -39,6 +39,11 @@ export const menuGuidelinesSecondary = {
       parentLinks: [pages.guidelines.link],
     },
     {
+      link: pages.gis.link,
+      title: pages.gis.pageTitle,
+      parentLinks: [pages.guidelines.link],
+    },
+    {
       link: pages.browserCompatibilityPage.link,
       title: pages.browserCompatibilityPage.pageTitle,
       parentLinks: [pages.guidelines.link],

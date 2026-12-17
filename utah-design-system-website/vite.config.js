@@ -7,8 +7,10 @@ import mkcert from 'vite-plugin-mkcert';
 export default defineConfig(({ mode }) => {
   // throw new Error(`website mode: '${mode}'`);
   return {
-    css: {
-      devSourcemap: true,
+    dev: {
+      sourcemap: {
+        css: true,
+      },
     },
     build: {
       minify: false,
