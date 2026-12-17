@@ -31,6 +31,7 @@
     /* The utah id button is this tall, but without it, the menu doesn't fill the space up to the mobile menu content popup */
     min-height: 46px;
     width: 100%;
+    box-sizing: border-box
   }
   .utah-design-system .main-menu__nav {
     display: none;
