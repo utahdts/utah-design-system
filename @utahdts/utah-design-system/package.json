@@ -85,7 +85,7 @@
     "jsdom": "^31.3.0",
     "prop-types": "15.8.1",
     "sass": "^1.109.0",
-    "typescript": "^7.0.2",
+    "typescript": "^6.0.2",
     "vite": "^8.4.4",
     "vitest": "^5.1.2"
   },
